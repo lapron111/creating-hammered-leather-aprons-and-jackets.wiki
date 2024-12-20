@@ -1,5 +1,3 @@
-[Hammered leather jackets and aprons](https://www.pexels.com/photo/a-man-making-a-leather-product-4452633/)
-
 Hammered leather is a unique material known for its textured surface and durability. The process of hammering the leather creates a distinctive finish, giving it a rugged yet refined appearance. This type of leather is highly valued for its strength, flexibility, and natural aesthetic, making it an ideal choice for crafting aprons and jackets. 
 
 In the USA, many artisans prefer hammered leather for its ability to withstand daily wear and tear while offering a timeless look. Whether you're making a [functional leather apron](https://leatherapron.shop/collections/carpenters) or a stylish jacket, this leather combines functionality with craftsmanship for lasting quality.
@@ -36,8 +34,6 @@ Apply leather dye or stain to achieve the desired color. Smooth out seams and ed
 Measure the desired apron dimensions, typically 24–36 inches long and 20–28 inches wide. Mark the leather using a template for accurate shaping. Cut the leather with a rotary cutter, ensuring smooth edges for a professional finish.
 ### Step II: Shape and Add Hammered Texture
 Use edge bevelers to shape the apron for comfort and style. Apply hammered texture with embossing plates or tools to specific areas, such as the chest or pockets. Work evenly to create a consistent, rugged aesthetic.
-
-![hammering leather process](https://www.pexels.com/photo/glazed-porcelain-hammer-5583139/)
 
 ### Step III: Design and Attach Pockets
 Cut additional leather for pockets, considering dimensions like 6x8 inches for tools or utensils. Stitch or rivet the pockets securely onto the apron body. Add reinforcement for high-stress areas to enhance durability during frequent use.
